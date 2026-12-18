@@ -9,11 +9,14 @@ If it weren't for all the existing references to resources on here, I'd change t
 
 
 Because this was created for the sake of sharing specific plots with schoolmates, most of the scripts are already rendered 
-and saved in the`assets` folder
+and saved in the `assets` folder
 
 ### Examples
 
+![](./assets/taylorApproxExp2X1-0-20.png)
+![](./assets/taylorApproxExp2X1-0-20-zoomed.png)
+![](./assets/taylorApproxCosX-0-10.png)
 ![Election Results Germany](./assets/ElectionResults.png)
-![Relativistic Energy](./assets/RelativisticEnergy.png)
-![Dom Saves Letty Movie Scene](./assets/DsL-scene.png)
 ![Bionomial Distribution](./assets/BinomialDistribution.png)
+![Dom Saves Letty Movie Scene](./assets/DsL-scene.png)
+![Relativistic Energy](./assets/RelativisticEnergy.png)
